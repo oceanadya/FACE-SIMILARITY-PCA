@@ -100,7 +100,7 @@ FACE-SIMILARITY-PCA/
 - **Deployment repository:** [oceanadya/FACE-SIMILARITY-PCA](https://github.com/oceanadya/FACE-SIMILARITY-PCA)
 
 The application code was adapted collaboratively by the project team. This repository is maintained as a fork and was connected to Streamlit for hosting.
-
+[🚀 Live Demo — Coba ANGEL](https://face-similarity-pca-2zsyeiuxlkwnn9qzaarawg.streamlit.app/)
 
 
 
