@@ -622,8 +622,6 @@ for member in anggota:
     <div class="profile-item">
         <div class="profile-info">
             <div class="name">• {member['nama']} •</div>
-            <div class="detail">📸 {member['ig']}</div>
-            <div class="detail">📞 {member['telp']}</div>
         </div>
     </div>
     <br>
