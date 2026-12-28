@@ -618,7 +618,7 @@ anggota = [
 ]
 
 for member in anggota:
-    st.sidebar.markdown(f"""
+   st.sidebar.markdown(f"""
     <div class="profile-item">
         <div class="profile-info">
             <div class="name">• {member['nama']} •</div>
