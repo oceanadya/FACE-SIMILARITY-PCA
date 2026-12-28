@@ -605,23 +605,15 @@ st.sidebar.markdown("**Sarjana Teknik Informatika**")
 anggota = [
     {
         "nama": "Gea Destadia Al-Zahra",
-        "ig": "@gea_destadia_10",
-        "telp": "0831-5068-7481",
     },
     {
         "nama": "Luna Amilia",
-        "ig": "@luunaaamiiii",
-        "telp": "lunaamilia0@gmail.com",
     },
     {
         "nama": "Nadia Azizah",
-        "ig": "@ndyyzh",
-        "telp": "0858-4631-3309",
     },
     {
         "nama": "Dalilah Arifah Ariandi DJR",
-        "ig": "@adellianav",
-        "telp": "0813-1211-6787",
     },
 ]
 
