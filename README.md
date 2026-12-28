@@ -1,51 +1,114 @@
-[README.md](https://github.com/user-attachments/files/29121497/README.md)
-# Deteksi Kemiripan Wajah dengan PCA (Eigenfaces)
+# ANGEL — Image Processing & Face Similarity App
 
-Aplikasi berbasis web untuk mendeteksi kemiripan antara dua wajah menggunakan metode Principal Component Analysis (PCA) atau yang lebih dikenal sebagai **Eigenfaces**.
+ANGEL is a Streamlit web application developed as a team assignment for the Linear Algebra course. The application demonstrates several image-processing techniques, including grayscale conversion, PCA-based image compression, and face-similarity comparison.
 
----
+> This repository is a fork of the original project: [FACE-SIMILARITY-PCA](https://github.com/lunabruhbgt/FACE-SIMILARITY-PCA). The team adapted the application collaboratively in Visual Studio Code. This fork was used to connect the project to Streamlit for deployment.
 
-## 📖 Deskripsi Proyek
+## Features
 
-Proyek ini dibuat untuk memenuhi tugas mata kuliah [Aljabar_Linear]. Aplikasi ini memungkinkan pengguna untuk:
+### 1. Grayscale Conversion
+- Upload an image in JPG, JPEG, PNG, or WEBP format.
+- Convert the uploaded image to grayscale.
+- Preview and download the processed image as PNG.
 
-1. Mengunggah **dataset wajah** (minimal 5 gambar) sebagai data latih.
-2. Mengunggah **dua gambar wajah** yang akan dibandingkan.
-3. Mendapatkan **skor kemiripan** (Cosine Similarity) antara 0% – 100%.
-4. Mengetahui **kesimpulan otomatis** (Mirip / Cukup Mirip / Tidak Mirip).
-5. Melihat **Kurva Akumulasi Informasi PCA** (grafik varians).
+### 2. Image Compression with PCA
+- Compress an RGB image using Principal Component Analysis (PCA), applied separately to each color channel.
+- Choose the number of PCA components or set a target variance percentage.
+- Compare the original image with the reconstructed result.
+- Review image-quality and compression metrics, including SSIM, PSNR, estimated storage reduction, and compression ratio.
+- View the cumulative explained-variance curve.
 
----
+### 3. Face-Similarity Comparison
+- Upload two face images for comparison.
+- Detect and preprocess faces using OpenCV, including grayscale conversion, CLAHE, and resizing.
+- Use the Labeled Faces in the Wild (LFW) dataset as the default training data, or upload a ZIP file containing face images.
+- Project image features with PCA and calculate a similarity score using cosine similarity and a normalized Euclidean-distance score.
+- Adjust the retained-variance percentage and similarity threshold.
 
-## ✨ Fitur Unggulan
+**Note:** The face-similarity score is an experimental output of this academic project. It should not be treated as identity verification or as a reliable determination that two images show the same person.
 
-- Upload data latih langsung di sidebar.
-- Tampilan modern dengan **card** dan **warna profesional**.
-- Grafik interaktif menggunakan **Matplotlib**.
-- **Animasi loading** dan progress bar.
-- **Responsif** (bisa diakses dari HP, tablet, atau laptop).
-- Kesimpulan dilengkapi dengan **balon animasi** jika wajah mirip.
+## Tech Stack
 
----
+- Python
+- Streamlit
+- NumPy
+- Pillow
+- OpenCV
+- scikit-learn
+- scikit-image
+- Matplotlib
 
-## 🛠️ Teknologi yang Digunakan
+## Run Locally
 
-| Teknologi | Kegunaan |
-|-----------|----------|
-| **Python 3.8+** | Bahasa pemrograman utama |
-| **Streamlit** | Membangun antarmuka web |
-| **OpenCV & PIL** | Membaca, mengubah grayscale, dan resize gambar |
-| **Scikit-learn** | Implementasi PCA dan Cosine Similarity |
-| **Matplotlib** | Membuat grafik akumulasi varians |
-| **GitHub** | Menyimpan kode secara online |
-| **Streamlit Cloud** | Men-deploy aplikasi ke internet |
+1. Clone this repository:
 
----
-
-## 🚀 Cara Menjalankan di Lokal (Localhost)
-
-Ikuti langkah-langkah berikut jika ingin menjalankan aplikasi di komputer sendiri:
-
-1. **Clone repositori** ini ke laptop:
    ```bash
-   git clone https://github.com/luunaaamiiii/FACE-SIMILARITY-PCA
+   git clone https://github.com/oceanadya/FACE-SIMILARITY-PCA.git
+   ```
+
+2. Move into the project directory:
+
+   ```bash
+   cd FACE-SIMILARITY-PCA
+   ```
+
+3. (Recommended) Create and activate a virtual environment.
+
+   **Windows:**
+
+   ```bash
+   python -m venv .venv
+   .venv\Scripts\activate
+   ```
+
+   **macOS / Linux:**
+
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate
+   ```
+
+4. Install the dependencies:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+5. Start the Streamlit application:
+
+   ```bash
+   streamlit run app.py
+   ```
+
+## Project Structure
+
+```text
+FACE-SIMILARITY-PCA/
+├── .devcontainer/
+├── app.py
+├── logo-kelompok.PNG
+├── requirements.txt
+└── README.md
+```
+
+## Academic Context & Attribution
+
+- **Course:** Linear Algebra
+- **Project type:** Team assignment
+- **Application name:** ANGEL
+- **Original repository:** [lunabruhbgt/FACE-SIMILARITY-PCA](https://github.com/lunabruhbgt/FACE-SIMILARITY-PCA)
+- **Deployment repository:** [oceanadya/FACE-SIMILARITY-PCA](https://github.com/oceanadya/FACE-SIMILARITY-PCA)
+
+The application code was adapted collaboratively by the project team. This repository is maintained as a fork and was connected to Streamlit for hosting.
+
+
+
+
+
+
+
+
+
+
+
+
